@@ -1,1 +1,44 @@
+enable
+configure terminal
+
+vlan 10
+ name IT
+vlan 20
+ name HR
+vlan 30
+ name FIN
+vlan 50
+ name MGT
+exit
+
+interface FastEthernet0/1
+ switchport mode trunk
+ switchport trunk native vlan 50
+ switchport trunk allowed vlan 10,20,30,50
+ no shutdown
+exit
+
+interface FastEthernet0/2
+ switchport mode trunk
+ switchport trunk native vlan 50
+ switchport trunk allowed vlan 10,20,30,50
+ no shutdown
+exit
+
+interface range FastEthernet0/3 - 6
+ switchport mode trunk
+ switchport trunk native vlan 50
+ switchport trunk allowed vlan 10,20,30,50
+ no shutdown
+exit
+
+interface FastEthernet0/7
+ switchport mode access
+ switchport access vlan 50
+ spanning-tree portfast
+ no shutdown
+exit
+
+end
+write memory
 
