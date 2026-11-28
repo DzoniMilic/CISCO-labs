@@ -1,1 +1,39 @@
+enable
+configure terminal
+
+interface GigabitEthernet0/0
+ ip address 192.168.1.1 255.255.255.0
+ no shutdown
+exit
+
+interface GigabitEthernet0/1
+ no shutdown
+exit
+
+interface GigabitEthernet0/1.10
+ encapsulation dot1Q 10
+ ip address 192.168.10.1 255.255.255.0
+ ip helper-address 192.168.1.5
+exit
+
+interface GigabitEthernet0/1.20
+ encapsulation dot1Q 20
+ ip address 192.168.20.1 255.255.255.0
+ ip helper-address 192.168.1.5
+exit
+
+interface GigabitEthernet0/1.30
+ encapsulation dot1Q 30
+ ip address 192.168.30.1 255.255.255.0
+ ip helper-address 192.168.1.5
+exit
+
+interface GigabitEthernet0/1.50
+ encapsulation dot1Q 50 native
+ ip address 192.168.50.1 255.255.255.0
+ ip helper-address 192.168.1.5
+exit
+
+end
+write memory
 
