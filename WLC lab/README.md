@@ -1,11 +1,11 @@
-# WLC and ACL Labs
+# Enterprise Wireless Labs (Cisco WLC)
 
-A collection of hands-on networking labs documenting my journey towards mastering **Wireless LAN Controllers (WLCs)** and **Access Control Lists (ACLs)** using **Cisco Packet Tracer**.
+A collection of hands-on networking labs documenting my journey towards mastering **Wireless LAN Controllers (WLCs)** and enterprise wireless architectures using **Cisco Packet Tracer**.
 
 ---
 
 ## About This Repository
-This repository contains practical exercises designed to strengthen my understanding of enterprise wireless networking, traffic filtering, network access control, and their implementation in Cisco environments.
+This repository contains practical exercises designed to strengthen my understanding of enterprise wireless networking, VLAN segmentation, and controller-based deployments in Cisco environments.
 
 Rather than documenting only successful configurations, each lab also highlights real configuration challenges, layer-by-layer troubleshooting processes, mistakes, and key lessons learned.
 
@@ -17,7 +17,7 @@ Rather than documenting only successful configurations, each lab also highlights
 | :---: | :--- | :--- | :---: |
 | 01 | [Enterprise Wireless Network Configuration](enterprise-wireless-network/README.md) | WLC-3504, 802.1Q Trunking, Router-on-a-Stick, DHCP Relay, FlexConnect, WPA2-PSK | **Completed** |
 
-*(Additional WLC and ACL labs will be added to this index as they are completed.)*
+*(Additional wireless labs will be added to this index as they are completed.)*
 
 ---
 
@@ -38,8 +38,6 @@ Each lab is organized into its own dedicated directory containing:
 * SSID configuration, VLAN mapping, and WPA2-PSK wireless security
 * Wireless integration with 802.1Q trunking, Native VLANs, and Router-on-a-Stick
 * FlexConnect Local Switching vs. Central Switching architectures
-* Standard, Extended, and Named Access Control Lists (ACLs) *(Upcoming)*
-* Network access control, traffic filtering, and policy enforcement *(Upcoming)*
 * Packet-level troubleshooting and verification
 
 ---
