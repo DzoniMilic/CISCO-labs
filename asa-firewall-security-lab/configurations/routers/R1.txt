@@ -1,1 +1,16 @@
+```cisco
+hostname R1
 
+interface GigabitEthernet0/0
+ description INSIDE-TO-PERIMETER-FW
+ ip address 10.10.10.2 255.255.255.252
+ no shutdown
+
+interface GigabitEthernet0/1
+ description INSIDE-LAN-to-SW1
+ ip address 192.168.100.1 255.255.255.0
+ ip helper-address 172.16.10.10
+ no shutdown
+
+ip route 0.0.0.0 0.0.0.0 10.10.10.1
+```
